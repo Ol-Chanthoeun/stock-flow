@@ -9,3 +9,23 @@ dist/
 *.log
 Thumbs.db
 .DS_Store
+
+# Database backups and local databases
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.dump
+/backups/
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Test coverage
+coverage/
+.phpunit.result.cache
